@@ -1,7 +1,5 @@
 [home](Home)
 
 
-## Body
-
 
 ### Footer
